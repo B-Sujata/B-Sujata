@@ -13,7 +13,7 @@
 > *"A curious IT student who enjoys turning ideas into projects and learning something new every day. I'm just as excited about a perfectly working piece of code as I am about discovering a great mystery movie."*
 
 - 🎓 B.Tech Information Technology @ **VIIT Pune** (CGPA: 8.64)
-- 🔬 **IEEE Accepted Researcher** — IIITCON 2026 (*Presenting July 31st, 2026*)
+- 🔬 **IEEE Accepted Researcher** — IIITCON 2026 (*Presented on July 31st, 2026*)
 - 🤖 Currently on a **6-month ML Engineer journey** — building every day
 - 🏆 Ranked **2nd in HSC Board Examinations** (Science Stream)
 - 🌱 Currently learning: **PyTorch · Deep Learning · DSA · FastAPI**
