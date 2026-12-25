@@ -19,7 +19,7 @@ I'm a final-year B.Tech IT student at **VIIT Pune** (2027, CGPA 8.62). I build P
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujata-bhadke-70a2342ba/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujatabhadke0@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhadkesujata06@gmail.com)
 
 </div>
 
