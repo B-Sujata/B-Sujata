@@ -13,12 +13,10 @@
 > *"A curious IT student who enjoys turning ideas into projects and learning something new every day. I'm just as excited about a perfectly working piece of code as I am about discovering a great mystery movie."*
 
 - 🎓 B.Tech Information Technology @ **VIIT Pune** (CGPA: 8.62)
-- 🔬 **IEEE Accepted Researcher** — IIITCON 2026 (*Presented on July 31st, 2026*)
-- 🤖 Currently on a **6-month ML Engineer journey** — building every day
-- 🏆 Ranked **2nd in HSC Board Examinations** (Science Stream)
-- 🌱 Currently learning: **PyTorch · Deep Learning · DSA · FastAPI**
-- 💡 Selected for **Smart India Hackathon 2024 & 2025**
-- 📫 Reach me at: **sujatabhadke0@gmail.com**
+- 🔬 **IEEE Published Paper** — IIITCON 2026 (*Published on 30th oct 2026*)
+
+
+- 📫 Reach me at: **bhadkesujata06@gmail.com**
 - ⚡ Fun fact: equally excited about a bug-free code and a good mystery movie 🎬
 
 ---
@@ -53,7 +51,6 @@
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 
 **ML / AI Stack:**
@@ -109,7 +106,7 @@
 
 <div align="center">
 
-### 🚀 Open to ML/AI Internship Opportunities!
+### 🚀 Open to AI and Data Engineer Internship Opportunities!
 
 [![](https://visitcount.itsvg.in/api?id=B-Sujata&icon=0&color=6)](https://visitcount.itsvg.in)
 
